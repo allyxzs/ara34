@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="src/assets/ara34-mark.jpg" alt="Logo ARA 34" width="140" />
+<img src="ara34-mark.jpg" alt="Logo ARA 34" width="140" />
 
 # ARA 34
 
@@ -57,7 +57,7 @@ Você fala, ela organiza. Simples assim.
 
 ## 🎬 Demonstração
 
-![Demonstração do ARA 34](docs/demo.gif)
+![Demonstração do ARA 34](demo.gif)
 
 ---
 
@@ -65,7 +65,7 @@ Você fala, ela organiza. Simples assim.
 
 ### Painel do dia
 
-![Painel do ARA 34 com tarefas, estudos e gráficos de progresso](docs/screenshot-home.png)
+![Painel do ARA 34 com tarefas, estudos e gráficos de progresso](screenshot-home.png)
 
 - **Tela inicial** com o nome ARA 34 em destaque, resumo de tarefas, hábitos e o próximo evento
 - **Progresso do Dia** e **Horas de Estudo 42** em gráficos
